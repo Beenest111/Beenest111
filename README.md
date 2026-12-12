@@ -26,9 +26,6 @@ Away from the bench I'm a **photographer**, which keeps my eye on detail and per
 
 ## 🛠️ Tech stack
 
-**Programming and web**
-
-<img src="https://skillicons.dev/icons?i=cpp,py,ts,react,vite,tailwind" height="44" alt="C++, Python, TypeScript, React, Vite, Tailwind CSS">
 
 **Hardware, vision and tools**
 
