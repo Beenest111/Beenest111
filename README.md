@@ -45,6 +45,8 @@ Away from the bench I'm a **photographer**, which keeps my eye on detail and per
   <a href="https://github.com/Beenest111/Biomed-Lib"><img src="assets/biomed-academy.svg" width="405" alt="BioMed Academy"></a>
 </p>
 
+**Also built: Keychain Buddy.** A pocket companion on an ESP32-C3, running my own firmware for Simple Circuits' design. It has animated faces on a small OLED, sound from a speaker, touch and motion sensing, and a rechargeable battery.
+
 <details>
 <summary><b>✦ IVIGIL: technical highlights</b></summary>
 
