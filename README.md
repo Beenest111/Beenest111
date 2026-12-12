@@ -26,7 +26,6 @@ Away from the bench I'm a **photographer**, which keeps my eye on detail and per
 
 ## 🛠️ Tech stack
 
-
 **Hardware, vision and tools**
 
 <img src="https://skillicons.dev/icons?i=arduino,opencv,githubactions,git,github,vscode" height="44" alt="Arduino, OpenCV, GitHub Actions, Git, GitHub, VS Code">
@@ -86,6 +85,13 @@ Classmates built the original three-finger glove. I extended it:
 
 **Poster, World Congress on Health Sciences and Technology (WCHST 2026), UPES**
 *Design and Development of an IoT-Enabled Multi-Parameter Patient Monitoring and Triage Support System for High-Volume OPDs*
+
+## 🏆 Honours
+
+- **Winner, photography competition** in my second semester at UPES
+- **ATL Marathon 2021–22** (Atal Innovation Mission, NITI Aayog): team in the top 350 in India and the top 10 from Sikkim
+- **ATL Marathon 2022–23:** certificate of merit for placing among the top 15 ATL schools
+- **Wipro earthian 2020:** best project report from Sikkim in the school category
 
 ## 🎬 Experience and leadership
 
