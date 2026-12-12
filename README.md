@@ -3,15 +3,15 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/B.Tech_Biomedical_Engineering-UPES-7b55c7?style=flat-square&labelColor=1c1436" alt="B.Tech Biomedical Engineering at UPES">
-  <img src="https://img.shields.io/badge/Focus-Medical_devices_%26_embedded-7b55c7?style=flat-square&labelColor=1c1436" alt="Focus: medical devices and embedded systems">
-  <img src="https://img.shields.io/badge/Home-Sikkim-7b55c7?style=flat-square&labelColor=1c1436" alt="Home: Sikkim">
+  <img src="https://img.shields.io/badge/B.Tech_Biomedical_Engineering-UPES-ffc61a?style=flat-square&labelColor=11234a" alt="B.Tech Biomedical Engineering at UPES">
+  <img src="https://img.shields.io/badge/Focus-Medical_devices_%26_embedded-ffc61a?style=flat-square&labelColor=11234a" alt="Focus: medical devices and embedded systems">
+  <img src="https://img.shields.io/badge/Home-Sikkim-ffc61a?style=flat-square&labelColor=11234a" alt="Home: Sikkim">
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/biraj-pradhan-34947731a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-b894f0?style=flat-square&labelColor=1c1436" alt="Connect on LinkedIn"></a>
-  <a href="https://instagram.com/biraj_prd"><img src="https://img.shields.io/badge/Instagram-Photography-b894f0?style=flat-square&labelColor=1c1436&logo=instagram&logoColor=white" alt="Instagram"></a>
-  <a href="https://github.com/Beenest111?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-b894f0?style=flat-square&labelColor=1c1436&logo=github&logoColor=white" alt="My repositories"></a>
+  <a href="https://www.linkedin.com/in/biraj-pradhan-34947731a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-8cc8ff?style=flat-square&labelColor=11234a" alt="Connect on LinkedIn"></a>
+  <a href="https://instagram.com/biraj_prd"><img src="https://img.shields.io/badge/Instagram-Photography-8cc8ff?style=flat-square&labelColor=11234a&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://github.com/Beenest111?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-8cc8ff?style=flat-square&labelColor=11234a&logo=github&logoColor=white" alt="My repositories"></a>
 </p>
 
 ---
